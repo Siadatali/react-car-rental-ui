@@ -3,6 +3,9 @@
 Built by Siadat Ali — a personal project to practice React, Vite, and Tailwind CSS.
 The app allows users to browse available cars, filter by type, and view details in a clean, modern UI.
 
+# 🚀 Live Preview
+[View on Vercel](https://react-car-rental-ui.vercel.app/)
+
 # ✨ Features
 
 🔍 Search and filter cars by category
